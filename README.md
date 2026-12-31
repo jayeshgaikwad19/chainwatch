@@ -2,7 +2,7 @@
 
 A browser dashboard that scores simulated crypto transactions for fraud risk and explains each score.
 
-**Live demo:** https://YOUR-USERNAME.github.io/chainwatch/
+**Live demo:** https://jayeshgaikwad19.github.io/chainwatch/
 
 ## Features
 - Live simulated transaction feed
